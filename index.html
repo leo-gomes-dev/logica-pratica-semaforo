@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semáforo Inteligente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Semáforo Inteligente</h1>
+
+    <!-- Caixa do Semáforo -->
+    <div class="semaforo">
+      <div id="luz-vermelha" class="luz"></div>
+      <div id="luz-amarela" class="luz"></div>
+      <div id="luz-verde" class="luz"></div>
+    </div>
+
+    <!-- Painel de Mensagem -->
+    <p id="mensagem" class="mensagem">Escolha uma cor abaixo</p>
+
+    <!-- Botões de Controle -->
+    <div class="controles">
+      <button onclick="mudarCor('vermelho')" class="btn btn-vermelho">Vermelho</button>
+      <button onclick="mudarCor('amarelo')" class="btn btn-amarelo">Amarelo</button>
+      <button onclick="mudarCor('verde')" class="btn btn-verde">Verde</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
